@@ -7,7 +7,7 @@ MySQL | 5 Tables | 1500 Orders | 15 Complex Queries| MySQL, JOIN, CTE, VIEW, Sto
 This project analyzes 【Zomato Food Delivery - SQL Project】 food delivery data using MySQL. It finds which cuisine sells most, which partners earn most, which orders have problems, and which areas give most sales.
 
 ## 📊 ER Diagram
-er daigram (unique project).png
+![ER Diagram](er%20daigram%20%28unique%20project%29.png)
 
 ## 📁 Files In This Repo
 - MY SQL( UNIQUE PROJECT).sql - Full SQL file, all tables + 15 questions
